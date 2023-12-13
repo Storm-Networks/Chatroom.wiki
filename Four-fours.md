@@ -50,7 +50,7 @@ Geoffrey Caveney has created (almost) all gamma function solutions for 113, gamm
 A special thank-you goes to Colin Harkins, who has a great list!
 
 I intend to fold them in eventually, but for now, additions from others (some of which use additional functions) are:
-
+‘’’
 93 (0) = (4 - sqrt(sqrt(sqrt(sqrt(4^ - 4!))))) * 4!   [Colin Harkins]
 99 (0) = ((sqrt(sqrt(sqrt(sqrt(4))))^-4!)+4)*4!
          [XDCrown per [this](https://www.youtube.com/watch?v=Noo4lN-vSvw&t=122s&scrlybrkr=ccd19dce) using a negative exponent]
@@ -127,6 +127,7 @@ I intend to fold them in eventually, but for now, additions from others (some of
 9573 = sq(gamma(4))/.4%+sq(4!)-pi(gamma(4)) [Arsenic]
 29675 = gamma(gamma(4))/.4%-sq(pi(phi(phi(sq(sq(4)))))-gamma(sqrt(4)) [Arsenic]
 29677 = gamma(gamma(4))/.4%-sq(pi(phi(phi(sq(sq(4)))))+gamma(sqrt(4)) [Arsenic]
+‘’’
 
 In the paper I mention some possible extensions; one possibility is using Euler's totient function phi(n). Geoffrey Caveney investigated using this phi() function and made a number of observations. First, he noted that no existing combination of functions and operations seems to be able to express 2179, 2227, 2263, 2467, 2611, etc., with four fours, while they can also be solved with phi. He shows that the phi function can express 2304 with just one four: gamma(4) = 6. He then showed some other useful values that can be derived with phi, including:
 
