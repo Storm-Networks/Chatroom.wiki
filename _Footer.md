@@ -1,12 +1,9 @@
 # No
 ## No
 ### No
-| NO | NO | NO | NO |
-| NO | NO | NO | NO |
-| NO | NO | NO | NO |
-| NO | NO | NO | NO |
-| NO | NO | NO | NO |
-| NO | NO | NO | NO |
-| NO | NO | NO | NO |
-| NO | NO | NO | NO |
+
+| Syntax | Description |
+| ----------- | ----------- |
+| Header | Title |
+| Paragraph | Text |
 
