@@ -2,8 +2,8 @@
 ## No
 ### No
 
-| Syntax | Description |
+| NO | no |
 | ----------- | ----------- |
-| Header | Title |
-| Paragraph | Text |
+| NO! | no, |
+| NO? | no. |
 
